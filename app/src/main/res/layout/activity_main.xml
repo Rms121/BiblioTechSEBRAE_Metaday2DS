@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:gravity="center_horizontal"
+    tools:context=".MainActivity">
+
+    <!-- 🔹 Nome do App -->
+    <TextView
+        android:id="@+id/textAppName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bibliotech SEBRAE"
+        android:textColor="@color/black"
+        android:textSize="28sp"
+        android:gravity="center"
+        android:layout_marginTop="60dp"
+        android:fontFamily="sans-serif-medium"/>
+
+    <!-- 🔹 Ícone central -->
+    <ImageView
+        android:src="@drawable/bibliotech"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="24dp"
+        android:layout_width="128dp"
+        android:layout_height="128dp"
+        android:contentDescription="Logo da biblioteca" />
+
+    <!-- 🔹 Campo Nome -->
+    <EditText
+        android:id="@+id/EditTextNome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Digite seu nome"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="32dp"
+        android:backgroundTint="@color/black"
+        android:inputType="textPersonName"
+        android:padding="12dp" />
+
+    <!-- 🔹 Campo E-mail -->
+    <EditText
+        android:id="@+id/EditTextEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Digite seu e-mail"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@color/black"
+        android:inputType="textEmailAddress"
+        android:padding="12dp" />
+
+    <!-- 🔹 Botão Entrar -->
+    <Button
+        android:id="@+id/buttonEntrar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="@color/corBotao"
+        android:text="Entrar"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:padding="12dp"
+        android:fontFamily="sans-serif" />
+
+</LinearLayout>
